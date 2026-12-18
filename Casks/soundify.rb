@@ -1,6 +1,6 @@
 cask "soundify" do
-  version "0.5.11"
-  sha256 "007933b7fb78ed702b7650970f8ad40681f9dbde28a213174d7cf47240f1c417"
+  version "0.5.12"
+  sha256 "8d54008e399fb1339ffe52b82ba576a8197602d4b060d96b12b53cf84dcb6c12"
 
   url "https://github.com/sar0o/soundify-releases/releases/download/v#{version}/Soundify-macos.zip"
   name "Soundify"
